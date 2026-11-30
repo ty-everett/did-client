@@ -1,17 +1,5 @@
-# This Repository Has Been Archived
+# Retired repository
 
-**⚠️ This repository has been archived.**
+The maintained DID package uses a different identifier and resolution model. Follow the [DID migration guide](https://github.com/bsv-blockchain/ts-stack/blob/main/docs/guides/identity-did-vc-migration.md) when replacing legacy did:bsv tokens.
 
-All development, documentation, issues, and releases have moved to the **[ts-stack monorepo](https://github.com/bsv-blockchain/ts-stack)**.
-
-The code from this repository is now maintained at:
-
-**https://github.com/bsv-blockchain/ts-stack/tree/main/packages/helpers/did-client**
-
-Please direct all new issues, pull requests, and contributions to the monorepo.
-
-This repository is retained for historical reference only and serves as a **permanent redirect**.
-
----
-
-*This is the complete content of the README following the migration to the monorepo.*
+[Maintained source](https://github.com/bsv-blockchain/ts-stack/tree/main/packages/helpers/did) · [Historical README](https://github.com/bsv-blockchain/did-client/blob/e6e236d0de8715a55b25c4dbc32ee386cc8dd2cf/README.md)
